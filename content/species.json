@@ -1,0 +1,144 @@
+{
+  // Handmade base monsters (doc §3 "Base monsters"). Traits are in order; traits after a summon fill its payload.
+  "species": [
+    {
+      "id": "minotaur", "name": "Minotaur", "color": "#B5543A",
+      "description": "Heavy bruiser from the design doc: gets hit, charges into a wall, the wall hit rains pebbles.",
+      "physicals": [ { "id": "heavy", "value": 50 }, { "id": "size_up", "value": 20 } ],
+      "passives": [ { "id": "vitality", "value": 40 } ],
+      "traits": [
+        { "trigger": { "id": "on_damaged", "value": 35 }, "action": { "id": "charge", "value": 2 }, "modifiers": [ { "id": "dash_touch", "value": 3 } ] },
+        { "trigger": { "id": "on_wall_hit", "value": 40 }, "action": { "id": "pebble_rain", "value": 5 } }
+      ]
+    },
+    {
+      "id": "archer_imp", "name": "Archer Imp", "color": "#D9B23B",
+      "description": "Ranged damage dealer.",
+      "physicals": [ { "id": "speed_up", "value": 20 } ],
+      "passives": [ { "id": "frail", "value": 15 } ],
+      "traits": [
+        { "trigger": { "id": "projectile", "value": 2.5 }, "action": { "id": "strike", "value": 5 }, "modifiers": [ { "id": "proj_aim" }, { "id": "proj_range", "value": 30 } ] }
+      ]
+    },
+    {
+      "id": "swordling", "name": "Swordling", "color": "#8FA9C9",
+      "description": "Ball-battle swordsman: a spinning blade.",
+      "physicals": [ { "id": "spin", "value": 200 } ],
+      "passives": [ { "id": "armor", "value": 1 } ],
+      "traits": [
+        { "trigger": { "id": "weapon", "value": 0.45 }, "action": { "id": "strike", "value": 6 }, "modifiers": [ { "id": "appearance_sword" }, { "id": "weapon_length", "value": 20 } ] }
+      ]
+    },
+    {
+      "id": "pyre_slime", "name": "Pyre Slime", "color": "#E0702A",
+      "description": "Slow blob that keeps a burning zone around itself.",
+      "physicals": [ { "id": "speed_down", "value": 25 } ],
+      "passives": [ { "id": "regen", "value": 1.5 }, { "id": "vitality", "value": 20 } ],
+      "traits": [
+        { "trigger": { "id": "timer", "value": 3 }, "action": { "id": "burn_aura", "value": 3 }, "modifiers": [ { "id": "wide", "value": 30 } ] }
+      ]
+    },
+    {
+      "id": "porcupine", "name": "Porcupine", "color": "#7A6A55",
+      "description": "Punishes attackers with thorns and needle bursts.",
+      "passives": [ { "id": "thorns", "value": 3 }, { "id": "armor", "value": 1 } ],
+      "traits": [
+        { "trigger": { "id": "on_damaged", "value": 40 }, "action": { "id": "needle_spray", "value": 6 } }
+      ]
+    },
+    {
+      "id": "medic_moth", "name": "Medic Moth", "color": "#9FE3B0",
+      "description": "Healer that blinks away from threats.",
+      "physicals": [ { "id": "speed_up", "value": 25 } ],
+      "passives": [ { "id": "glass", "value": 20 } ],
+      "traits": [
+        { "trigger": { "id": "timer", "value": 4 }, "action": { "id": "aura_heal", "value": 7 } },
+        { "trigger": { "id": "on_proximity", "value": 3 }, "action": { "id": "blink", "value": 4 } }
+      ]
+    },
+    {
+      "id": "totem_shaman", "name": "Totem Shaman", "color": "#6C5BB5",
+      "description": "Summoner: its totems carry a turret trait.",
+      "traits": [
+        { "trigger": { "id": "timer", "value": 7 }, "action": { "id": "summon_totem", "value": 8 } },
+        { "trigger": { "id": "projectile", "value": 2 }, "action": { "id": "strike", "value": 4 }, "modifiers": [ { "id": "proj_aim" } ] },
+        { "trigger": { "id": "on_contact", "value": 30 }, "action": { "id": "frost_aura", "value": 30 } }
+      ]
+    },
+    {
+      "id": "blink_fox", "name": "Blink Fox", "color": "#E8A04F",
+      "description": "Evasive skirmisher with burning bites.",
+      "physicals": [ { "id": "speed_up", "value": 40 } ],
+      "passives": [ { "id": "dodge", "value": 15 } ],
+      "traits": [
+        { "trigger": { "id": "on_proximity", "value": 2.5 }, "action": { "id": "evade", "value": 40 } },
+        { "trigger": { "id": "on_contact", "value": 45 }, "action": { "id": "strike", "value": 5 }, "modifiers": [ { "id": "ignite", "value": 2 } ] }
+      ]
+    },
+    {
+      "id": "stone_golem", "name": "Stone Golem", "color": "#8C8C80",
+      "description": "Tank whose shockwave needs a pre-trigger to recharge.",
+      "physicals": [ { "id": "speed_down", "value": 35 }, { "id": "size_up", "value": 40 } ],
+      "passives": [ { "id": "armor", "value": 3 }, { "id": "vitality", "value": 60 } ],
+      "traits": [
+        { "preTriggers": [ { "id": "pre_timer", "value": 4 } ], "trigger": { "id": "on_contact", "value": 60 }, "action": { "id": "shockwave", "value": 6 } }
+      ]
+    },
+    {
+      "id": "ember_wasp", "name": "Ember Wasp", "color": "#F2C14E",
+      "description": "Fast, erratic biter that slowly burns out.",
+      "physicals": [ { "id": "speed_up", "value": 35 }, { "id": "bounce_erratic", "value": 1 } ],
+      "passives": [ { "id": "decay", "value": 0.3 } ],
+      "traits": [
+        { "trigger": { "id": "on_contact", "value": 50 }, "action": { "id": "strike", "value": 4 }, "modifiers": [ { "id": "ignite", "value": 2 } ] }
+      ]
+    },
+    {
+      "id": "skipjack", "name": "Skipjack", "color": "#4FB3BF",
+      "description": "The doc's 'dashing shot': dashes along its own shots.",
+      "traits": [
+        { "trigger": { "id": "projectile", "value": 3 }, "action": { "id": "dash", "value": 5 }, "modifiers": [ { "id": "proj_wall" }, { "id": "proj_aim" } ] },
+        { "trigger": { "id": "on_wall_hit", "value": 35 }, "action": { "id": "strike", "value": 5 } }
+      ]
+    },
+    {
+      "id": "lancer_beetle", "name": "Lancer Beetle", "color": "#3E7D4F",
+      "description": "Solid spear that clashes with other solid weapons.",
+      "physicals": [ { "id": "heavy", "value": 40 } ],
+      "traits": [
+        { "trigger": { "id": "weapon", "value": 0.5 }, "action": { "id": "strike", "value": 7 }, "modifiers": [ { "id": "appearance_spear" }, { "id": "weapon_tangible" }, { "id": "knockback", "value": 6 } ] }
+      ]
+    },
+    {
+      "id": "rally_beetle", "name": "Rally Beetle", "color": "#C44F7C",
+      "description": "Social support: bumping allies hastes them.",
+      "traits": [
+        { "trigger": { "id": "on_ally_collision", "value": 60 }, "action": { "id": "haste_allies", "value": 30 } },
+        { "trigger": { "id": "timer", "value": 5 }, "action": { "id": "shield", "value": 8 } }
+      ]
+    },
+    {
+      "id": "bomb_tick", "name": "Bomb Tick", "color": "#5B5B8F",
+      "description": "Drawbacks and pre-triggers: needs two contacts to blow up; sometimes hurts itself.",
+      "traits": [
+        { "preTriggers": [ { "id": "pre_contact", "value": 60 } ], "trigger": { "id": "on_contact", "value": 100 }, "action": { "id": "shockwave", "value": 8 }, "modifiers": [ { "id": "wide", "value": 40 } ] },
+        { "trigger": { "id": "on_damaged", "value": 25 }, "action": { "id": "self_harm", "value": 3 } }
+      ]
+    },
+    {
+      "id": "training_ball", "name": "Training Ball", "color": "#BBBBBB", "role": "Benchmark",
+      "description": "Scenario score baseline (= 100).",
+      "traits": [
+        { "trigger": { "id": "on_contact", "value": 40 }, "action": { "id": "strike", "value": 6 } }
+      ]
+    },
+    {
+      "id": "ouroboros", "name": "Ouroboros", "color": "#FF00FF", "role": "Dev",
+      "description": "Deliberate infinite loop for testing the loop guard.",
+      "traits": [
+        { "trigger": { "id": "on_damaged", "value": 100 }, "action": { "id": "self_harm", "value": 1 } },
+        { "trigger": { "id": "on_damaged", "value": 100 }, "action": { "id": "heal_self", "value": 1 } }
+      ]
+    }
+  ]
+}

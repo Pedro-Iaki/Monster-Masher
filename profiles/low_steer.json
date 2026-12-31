@@ -1,0 +1,8 @@
+{
+  "name": "Low steer",
+  "description": "steer",
+  "overrides": {
+    "sim.steerRate": 1
+  },
+  "isDefault": false
+}

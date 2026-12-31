@@ -1,0 +1,15 @@
+{
+  // Simulated fight situations used to score offspring (doc §4 "Simulated fights"). Examples, not a complete list.
+  "scenarios": [
+    { "id": "duel", "name": "Duel", "description": "Alone against one random base monster.", "category": "Duelist",
+      "allies": 0, "enemies": 1, "allyScale": 1, "enemyScale": 1, "enemyHpMult": 1, "duration": 30 },
+    { "id": "swarm", "name": "Swarm", "description": "Alone against many weakened enemies.", "category": "CrowdController",
+      "allies": 0, "enemies": 8, "allyScale": 1, "enemyScale": 0.35, "enemyHpMult": 0.35, "duration": 25 },
+    { "id": "squad", "name": "Squad", "description": "With three allies against four enemies.", "category": "Skirmisher",
+      "allies": 3, "enemies": 4, "allyScale": 1, "enemyScale": 1, "enemyHpMult": 1, "duration": 25 },
+    { "id": "escort", "name": "Escort", "description": "With three weak allies against three enemies.", "category": "Support",
+      "allies": 3, "enemies": 3, "allyScale": 0.4, "enemyScale": 1, "enemyHpMult": 1, "duration": 25 },
+    { "id": "marathon", "name": "Marathon", "description": "With one ally against two very durable enemies. A long battle.", "category": "Tank",
+      "allies": 1, "enemies": 2, "allyScale": 1, "enemyScale": 1, "enemyHpMult": 3, "duration": 40 }
+  ]
+}

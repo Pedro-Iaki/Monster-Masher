@@ -1,0 +1,99 @@
+{
+  // Every placeholder number from the design doc (constitution P4). See .spec/decisions.md.
+  "fusion": {
+    "minGenomeCountPct": 0.4,
+    "defaultGenomeCountPct": 0.7,
+    "baseSlots": 3,
+    "slotsPerDepth": 1,
+    "maxSlots": 8,
+    "maxDegreesOfControl": 6,
+    "maxOffspringChoices": 5,
+    "quality": [
+      { "offspring": 6, "topPct": 50 },
+      { "offspring": 12, "topPct": 25 },
+      { "offspring": 24, "topPct": 10 },
+      { "offspring": 40, "topPct": 5 },
+      { "offspring": 64, "topPct": 0 }
+    ],
+    "mutation": {
+      "None": { "min": 0, "avg": 0, "max": 0 },
+      "Low": { "min": 0, "avg": 0.05, "max": 0.10 },
+      "Medium": { "min": 0.05, "avg": 0.12, "max": 0.20 },
+      "High": { "min": 0.15, "avg": 0.25, "max": 0.35 },
+      "Extreme": { "min": 0.30, "avg": 0.45, "max": 0.60 }
+    },
+    "duplicateX": {
+      "Trigger": 0.10, "PreTrigger": 0.10,
+      "Action": 0.20, "TriggerModifier": 0.20, "ActionModifier": 0.20,
+      "Physical": 0.35, "Passive": 0.35
+    },
+    "valueVariationMin": 0.85,
+    "valueVariationMax": 1.15,
+    "assemblyPreTriggerChance": 0.3,
+    "assemblyMaxModifiers": 2,
+    "mutationValueRerollMin": 0.7,
+    "mutationValueRerollMax": 1.3,
+    "freeGenomeLimit": 3,
+    "preTriggerMultMin": 0.05,
+    "preTriggerMultMax": 0.95,
+    "summonPayloadPenalty": 0.5,
+    "baseLifespan": 5
+  },
+  "sim": {
+    "dt": 0.0166667,
+    "arenaWidthM": 24,
+    "arenaHeightM": 16,
+    "defaultSpeedM": 7,
+    "defaultRadiusM": 0.9,
+    "defaultHp": 60,
+    "defaultRotationDeg": 90,
+    "bodyContactDamage": 2,
+    "bodyContactCooldown": 0.5,
+    "speedRelaxRate": 2.5,
+    "steerRate": 2.0,
+    "minDamage": 0.5,
+    "defaultStrength": 1,
+    "proximityCooldown": 1.5,
+    "maxActionsPerOwnerPerTick": 40,
+    "maxEventsPerTick": 4000,
+    "loopTicksToExclude": 3,
+    "projectileSpeedM": 18,
+    "projectileRangeM": 14,
+    "projectileRadiusM": 0.25,
+    "strikeRangeM": 3,
+    "defaultRadiusActionM": 3.5,
+    "weaponBaseLengthM": 1.6,
+    "weaponThicknessM": 0.18,
+    "summonHpPct": 0.3,
+    "maxSummonsPerTrait": 3,
+    "maxSummonsPerOwner": 12,
+    "maxEntities": 400,
+    "maxLiveEffects": 300
+  },
+  "scoring": {
+    "healWeight": 1.0,
+    "selfHealShare": 0.5,
+    "shieldWeight": 0.7,
+    "killWeight": 15,
+    "survivalWeight": 30,
+    "winBonus": 20,
+    "materialWeight": 0.25,
+    "materialTopXPerGenome": 0.06,
+    "runsPerScenario": 2,
+    "benchmarkSpeciesId": "training_ball",
+    "supportShareForCarry": 0.25
+  },
+  // Global modifiers (FB-17): multipliers default to 1, additive values to 0 (= no change).
+  "modifiers": {
+    "actionRangeMult": 1,
+    "actionAreaMult": 1,
+    "triggerRangeMult": 1,
+    "projectileSpeedMult": 1,
+    "aimTurnRateMult": 1,
+    "aimSpreadDeg": 0,
+    "contactKnockback": 0,
+    "projectileKnockback": 0,
+    "weaponKnockbackMult": 1,
+    "abilityKnockbackMult": 1
+  }
+}

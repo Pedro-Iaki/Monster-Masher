@@ -1,0 +1,8 @@
+{
+  "name": "No steer",
+  "description": "Slow fights, useless traits",
+  "overrides": {
+    "sim.steerRate": 0
+  },
+  "isDefault": false
+}

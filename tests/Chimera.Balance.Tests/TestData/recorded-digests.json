@@ -1,0 +1,1567 @@
+[
+  {
+    "runId": "20261230-165923-new-profile",
+    "profile": "New profile",
+    "seed": 1,
+    "runsPerFight": 3,
+    "fusions": 45,
+    "overrides": "sim.steerRate=0",
+    "pacing": [
+      {
+        "scenario": "escort",
+        "avgDuration": 24.962757534450954,
+        "timeLimit": 25,
+        "decidedRate": 0.044444444444444446
+      },
+      {
+        "scenario": "squad",
+        "avgDuration": 24.972757381863065,
+        "timeLimit": 25,
+        "decidedRate": 0.022222222222222223
+      },
+      {
+        "scenario": "swarm",
+        "avgDuration": 24.050919596354166,
+        "timeLimit": 25,
+        "decidedRate": 0.24444444444444444
+      },
+      {
+        "scenario": "duel",
+        "avgDuration": 30.01638412475586,
+        "timeLimit": 30,
+        "decidedRate": 0
+      },
+      {
+        "scenario": "marathon",
+        "avgDuration": 40.016231536865234,
+        "timeLimit": 40,
+        "decidedRate": 0
+      }
+    ],
+    "species": [
+      {
+        "species": "archer_imp",
+        "best": 191.58345138340766,
+        "bestScenario": "marathon",
+        "scores": {
+          "duel": 174.38423645320196,
+          "escort": 104.2757368304888,
+          "marathon": 191.58345138340766,
+          "squad": 133.72821266028086,
+          "swarm": 88.02569645082077
+        }
+      },
+      {
+        "species": "blink_fox",
+        "best": 183.8801790526933,
+        "bestScenario": "marathon",
+        "scores": {
+          "duel": 133.99014778325125,
+          "escort": 109.67986927683795,
+          "marathon": 183.8801790526933,
+          "squad": 155.45905371511085,
+          "swarm": 137.25506331329603
+        }
+      },
+      {
+        "species": "bomb_tick",
+        "best": 137.3824677795598,
+        "bestScenario": "squad",
+        "scores": {
+          "duel": 125.61576354679802,
+          "escort": 114.46211791489725,
+          "marathon": 113.97495885578945,
+          "squad": 137.3824677795598,
+          "swarm": 128.33236740922294
+        }
+      },
+      {
+        "species": "ember_wasp",
+        "best": 176.8472906403941,
+        "bestScenario": "duel",
+        "scores": {
+          "duel": 176.8472906403941,
+          "escort": 113.31853792583259,
+          "marathon": 128.657388454031,
+          "squad": 163.3423728690211,
+          "swarm": 135.1928980588333
+        }
+      },
+      {
+        "species": "lancer_beetle",
+        "best": 162.0810418043955,
+        "bestScenario": "squad",
+        "scores": {
+          "duel": 114.28571428571428,
+          "escort": 117.99682618882568,
+          "marathon": 143.49167147103347,
+          "squad": 162.0810418043955,
+          "swarm": 102.66258607836672
+        }
+      },
+      {
+        "species": "medic_moth",
+        "best": 117.08765068208811,
+        "bestScenario": "squad",
+        "scores": {
+          "duel": 112.31527093596058,
+          "escort": 78.01296160622654,
+          "marathon": 116.26248096605167,
+          "squad": 117.08765068208811,
+          "swarm": 68.57629270244077
+        }
+      },
+      {
+        "species": "minotaur",
+        "best": 112.57379751783888,
+        "bestScenario": "squad",
+        "scores": {
+          "duel": 102.4630541871921,
+          "escort": 81.61013969887944,
+          "marathon": 99.28673391748492,
+          "squad": 112.57379751783888,
+          "swarm": 92.77493124254374
+        }
+      },
+      {
+        "species": "porcupine",
+        "best": 161.45037627208262,
+        "bestScenario": "squad",
+        "scores": {
+          "duel": 120.6896551724138,
+          "escort": 94.60538487386022,
+          "marathon": 145.82739018622192,
+          "squad": 161.45037627208262,
+          "swarm": 146.25541499494324
+        }
+      },
+      {
+        "species": "pyre_slime",
+        "best": 209.0134851385129,
+        "bestScenario": "marathon",
+        "scores": {
+          "duel": 146.48956530199845,
+          "escort": 124.63668068975895,
+          "marathon": 209.0134851385129,
+          "squad": 143.27874281773418,
+          "swarm": 143.5414034221521
+        }
+      },
+      {
+        "species": "rally_beetle",
+        "best": 194.87684729064034,
+        "bestScenario": "duel",
+        "scores": {
+          "duel": 194.87684729064034,
+          "escort": 104.48177120684564,
+          "marathon": 180.6704714099901,
+          "squad": 133.70109285031845,
+          "swarm": 68.90699314928504
+        }
+      },
+      {
+        "species": "skipjack",
+        "best": 113.30049261083744,
+        "bestScenario": "duel",
+        "scores": {
+          "duel": 113.30049261083744,
+          "escort": 68.91494277750341,
+          "marathon": 105.49215393704749,
+          "squad": 73.06336806739398,
+          "swarm": 62.148129197136484
+        }
+      },
+      {
+        "species": "stone_golem",
+        "best": 122.66444603484405,
+        "bestScenario": "squad",
+        "scores": {
+          "duel": 118.71921182266009,
+          "escort": 86.80823776887173,
+          "marathon": 114.55064202790341,
+          "squad": 122.66444603484405,
+          "swarm": 75.49232509683695
+        }
+      },
+      {
+        "species": "swordling",
+        "best": 171.85635755524422,
+        "bestScenario": "squad",
+        "scores": {
+          "duel": 132.0197044334975,
+          "escort": 97.2044339088564,
+          "marathon": 146.71897091874922,
+          "squad": 171.85635755524422,
+          "swarm": 99.55408217927307
+        }
+      },
+      {
+        "species": "totem_shaman",
+        "best": 153.2097000922146,
+        "bestScenario": "marathon",
+        "scores": {
+          "duel": 145.8128078817734,
+          "escort": 85.76861815487328,
+          "marathon": 153.2097000922146,
+          "squad": 133.70109285031845,
+          "swarm": 87.22345009611045
+        }
+      }
+    ],
+    "fusion": {
+      "fusions": 45,
+      "offspring": 606,
+      "validRate": 1,
+      "loopRate": 0,
+      "meanFight": 170.23166135385947,
+      "meanFinal": 200.48485349957528,
+      "levelFightCorrelation": 0.2497567833718925,
+      "categories": [
+        {
+          "name": "Tank",
+          "value": 0.24092409240924093,
+          "count": 146
+        },
+        {
+          "name": "Skirmisher",
+          "value": 0.19471947194719472,
+          "count": 118
+        },
+        {
+          "name": "Duelist",
+          "value": 0.19141914191419143,
+          "count": 116
+        },
+        {
+          "name": "CrowdController",
+          "value": 0.1848184818481848,
+          "count": 112
+        },
+        {
+          "name": "Carry",
+          "value": 0.14026402640264027,
+          "count": 85
+        },
+        {
+          "name": "Support",
+          "value": 0.04785478547854786,
+          "count": 29
+        }
+      ],
+      "fightByMutation": [
+        {
+          "name": "None",
+          "value": 200.90573601642657,
+          "count": 138
+        },
+        {
+          "name": "Low",
+          "value": 166.56101931566084,
+          "count": 150
+        },
+        {
+          "name": "Medium",
+          "value": 170.14988845119856,
+          "count": 90
+        },
+        {
+          "name": "High",
+          "value": 153.79724606944103,
+          "count": 168
+        },
+        {
+          "name": "Extreme",
+          "value": 154.99691687581574,
+          "count": 60
+        }
+      ],
+      "fightByLevel": [
+        {
+          "name": "-20\u002B",
+          "value": 111.3072073137438,
+          "count": 1
+        },
+        {
+          "name": "0\u002B",
+          "value": 119.90017890557365,
+          "count": 41
+        },
+        {
+          "name": "20\u002B",
+          "value": 159.75943529114875,
+          "count": 209
+        },
+        {
+          "name": "40\u002B",
+          "value": 190.7651277246523,
+          "count": 156
+        },
+        {
+          "name": "60\u002B",
+          "value": 172.522324532751,
+          "count": 159
+        },
+        {
+          "name": "80\u002B",
+          "value": 189.37794600078482,
+          "count": 38
+        },
+        {
+          "name": "100\u002B",
+          "value": 178.3393941817855,
+          "count": 2
+        }
+      ]
+    }
+  },
+  {
+    "runId": "20261230-170123-fast-no-steer",
+    "profile": "Fast no steer",
+    "seed": 1,
+    "runsPerFight": 3,
+    "fusions": 45,
+    "overrides": "sim.defaultSpeedM=21; sim.projectileSpeedM=54; sim.steerRate=0",
+    "pacing": [
+      {
+        "scenario": "escort",
+        "avgDuration": 22.12391185760498,
+        "timeLimit": 25,
+        "decidedRate": 0.4222222222222222
+      },
+      {
+        "scenario": "squad",
+        "avgDuration": 20.367642233106825,
+        "timeLimit": 25,
+        "decidedRate": 0.4888888888888889
+      },
+      {
+        "scenario": "swarm",
+        "avgDuration": 18.42952340443929,
+        "timeLimit": 25,
+        "decidedRate": 0.6444444444444445
+      },
+      {
+        "scenario": "duel",
+        "avgDuration": 29.79675784640842,
+        "timeLimit": 30,
+        "decidedRate": 0.06666666666666667
+      },
+      {
+        "scenario": "marathon",
+        "avgDuration": 37.437381998697916,
+        "timeLimit": 40,
+        "decidedRate": 0.28888888888888886
+      }
+    ],
+    "species": [
+      {
+        "species": "archer_imp",
+        "best": 96.56551313326456,
+        "bestScenario": "marathon",
+        "scores": {
+          "duel": 89.73684210526316,
+          "escort": 74.26926245215448,
+          "marathon": 96.56551313326456,
+          "squad": 73.77690042406654,
+          "swarm": 46.51654868181245
+        }
+      },
+      {
+        "species": "blink_fox",
+        "best": 238.70936150336365,
+        "bestScenario": "marathon",
+        "scores": {
+          "duel": 128.42105263157893,
+          "escort": 153.44174548450943,
+          "marathon": 238.70936150336365,
+          "squad": 178.43927268578025,
+          "swarm": 172.59137085292423
+        }
+      },
+      {
+        "species": "bomb_tick",
+        "best": 136.51586055047844,
+        "bestScenario": "marathon",
+        "scores": {
+          "duel": 102.88584602506538,
+          "escort": 69.84263782738883,
+          "marathon": 136.51586055047844,
+          "squad": 78.00763687404624,
+          "swarm": 107.01981765816684
+        }
+      },
+      {
+        "species": "ember_wasp",
+        "best": 144.9217480583712,
+        "bestScenario": "marathon",
+        "scores": {
+          "duel": 132.6190770299811,
+          "escort": 129.41380480367255,
+          "marathon": 144.9217480583712,
+          "squad": 97.51896069421697,
+          "swarm": 130.28013987380228
+        }
+      },
+      {
+        "species": "lancer_beetle",
+        "best": 136.51018409483027,
+        "bestScenario": "squad",
+        "scores": {
+          "duel": 101.84210526315789,
+          "escort": 92.9978053629264,
+          "marathon": 130.81106191644832,
+          "squad": 136.51018409483027,
+          "swarm": 106.8900421036534
+        }
+      },
+      {
+        "species": "medic_moth",
+        "best": 134.28844216238124,
+        "bestScenario": "marathon",
+        "scores": {
+          "duel": 84.73684210526315,
+          "escort": 70.56522073431154,
+          "marathon": 134.28844216238124,
+          "squad": 72.60415041568426,
+          "swarm": 45.78542996055497
+        }
+      },
+      {
+        "species": "minotaur",
+        "best": 121.71830555864112,
+        "bestScenario": "squad",
+        "scores": {
+          "duel": 61.84210526315789,
+          "escort": 79.20486434598654,
+          "marathon": 105.33482698294384,
+          "squad": 121.71830555864112,
+          "swarm": 112.30487322960055
+        }
+      },
+      {
+        "species": "porcupine",
+        "best": 181.51790942291632,
+        "bestScenario": "marathon",
+        "scores": {
+          "duel": 93.94736842105263,
+          "escort": 135.26945321448054,
+          "marathon": 181.51790942291632,
+          "squad": 180.30532533017072,
+          "swarm": 158.11825002465935
+        }
+      },
+      {
+        "species": "pyre_slime",
+        "best": 154.05406257747643,
+        "bestScenario": "marathon",
+        "scores": {
+          "duel": 111.30852096959164,
+          "escort": 99.04562077048162,
+          "marathon": 154.05406257747643,
+          "squad": 145.32201491721142,
+          "swarm": 109.35952361983087
+        }
+      },
+      {
+        "species": "rally_beetle",
+        "best": 149.51123506121456,
+        "bestScenario": "marathon",
+        "scores": {
+          "duel": 115.15789473684208,
+          "escort": 88.14042525637795,
+          "marathon": 149.51123506121456,
+          "squad": 103.2189458981086,
+          "swarm": 68.16089042660167
+        }
+      },
+      {
+        "species": "skipjack",
+        "best": 84.3757968200198,
+        "bestScenario": "marathon",
+        "scores": {
+          "duel": 76.31578947368422,
+          "escort": 47.158543487131624,
+          "marathon": 84.3757968200198,
+          "squad": 47.83748596936139,
+          "swarm": 52.97839132773782
+        }
+      },
+      {
+        "species": "stone_golem",
+        "best": 129.3234743471538,
+        "bestScenario": "marathon",
+        "scores": {
+          "duel": 95.52631578947368,
+          "escort": 96.21316182686009,
+          "marathon": 129.3234743471538,
+          "squad": 121.97263594568832,
+          "swarm": 98.17902321216398
+        }
+      },
+      {
+        "species": "swordling",
+        "best": 154.37611494498955,
+        "bestScenario": "marathon",
+        "scores": {
+          "duel": 101.3157894736842,
+          "escort": 102.41411497473965,
+          "marathon": 154.37611494498955,
+          "squad": 133.35388542653598,
+          "swarm": 123.9818802840231
+        }
+      },
+      {
+        "species": "totem_shaman",
+        "best": 120.35978359479415,
+        "bestScenario": "marathon",
+        "scores": {
+          "duel": 95.26315789473685,
+          "escort": 73.40956026656083,
+          "marathon": 120.35978359479415,
+          "squad": 75.2511311817791,
+          "swarm": 49.46477120660004
+        }
+      }
+    ],
+    "fusion": {
+      "fusions": 45,
+      "offspring": 606,
+      "validRate": 1,
+      "loopRate": 0,
+      "meanFight": 170.65469082346638,
+      "meanFinal": 200.90788296918222,
+      "levelFightCorrelation": 0.17566029217171708,
+      "categories": [
+        {
+          "name": "Tank",
+          "value": 0.4174917491749175,
+          "count": 253
+        },
+        {
+          "name": "Skirmisher",
+          "value": 0.19636963696369636,
+          "count": 119
+        },
+        {
+          "name": "Duelist",
+          "value": 0.17656765676567657,
+          "count": 107
+        },
+        {
+          "name": "Carry",
+          "value": 0.13366336633663367,
+          "count": 81
+        },
+        {
+          "name": "CrowdController",
+          "value": 0.06930693069306931,
+          "count": 42
+        },
+        {
+          "name": "Support",
+          "value": 0.006600660066006601,
+          "count": 4
+        }
+      ],
+      "fightByMutation": [
+        {
+          "name": "None",
+          "value": 220.31452629617195,
+          "count": 138
+        },
+        {
+          "name": "Low",
+          "value": 188.4125973023356,
+          "count": 150
+        },
+        {
+          "name": "Medium",
+          "value": 151.23753390604827,
+          "count": 90
+        },
+        {
+          "name": "High",
+          "value": 141.21509114494603,
+          "count": 168
+        },
+        {
+          "name": "Extreme",
+          "value": 123.59891751505502,
+          "count": 60
+        }
+      ],
+      "fightByLevel": [
+        {
+          "name": "-20\u002B",
+          "value": 132.88060361712536,
+          "count": 1
+        },
+        {
+          "name": "0\u002B",
+          "value": 106.29855079648792,
+          "count": 41
+        },
+        {
+          "name": "20\u002B",
+          "value": 161.25032853396337,
+          "count": 209
+        },
+        {
+          "name": "40\u002B",
+          "value": 209.7681468952652,
+          "count": 156
+        },
+        {
+          "name": "60\u002B",
+          "value": 159.96776993222625,
+          "count": 159
+        },
+        {
+          "name": "80\u002B",
+          "value": 175.3316718384053,
+          "count": 38
+        },
+        {
+          "name": "100\u002B",
+          "value": 201.49646220221393,
+          "count": 2
+        }
+      ]
+    }
+  },
+  {
+    "runId": "20261230-170259-low-steer-faster",
+    "profile": "Low steer faster",
+    "seed": 42844,
+    "runsPerFight": 3,
+    "fusions": 45,
+    "overrides": "sim.defaultSpeedM=14; sim.projectileSpeedM=36; sim.steerRate=1",
+    "pacing": [
+      {
+        "scenario": "escort",
+        "avgDuration": 21.40725606282552,
+        "timeLimit": 25,
+        "decidedRate": 0.4888888888888889
+      },
+      {
+        "scenario": "squad",
+        "avgDuration": 23.930180676778157,
+        "timeLimit": 25,
+        "decidedRate": 0.24444444444444444
+      },
+      {
+        "scenario": "swarm",
+        "avgDuration": 20.67541440327962,
+        "timeLimit": 25,
+        "decidedRate": 0.4222222222222222
+      },
+      {
+        "scenario": "duel",
+        "avgDuration": 27.815676922268338,
+        "timeLimit": 30,
+        "decidedRate": 0.24444444444444444
+      },
+      {
+        "scenario": "marathon",
+        "avgDuration": 35.440375391642256,
+        "timeLimit": 40,
+        "decidedRate": 0.35555555555555557
+      }
+    ],
+    "species": [
+      {
+        "species": "archer_imp",
+        "best": 115.50194338937689,
+        "bestScenario": "duel",
+        "scores": {
+          "duel": 115.50194338937689,
+          "escort": 72.64752620598193,
+          "marathon": 100.37305581388178,
+          "squad": 105.65866917948108,
+          "swarm": 42.378202412290385
+        }
+      },
+      {
+        "species": "blink_fox",
+        "best": 303.4515741527097,
+        "bestScenario": "squad",
+        "scores": {
+          "duel": 123.01486185248267,
+          "escort": 174.73105421886663,
+          "marathon": 196.83307102104,
+          "squad": 303.4515741527097,
+          "swarm": 139.8090698698026
+        }
+      },
+      {
+        "species": "bomb_tick",
+        "best": 133.47416003223526,
+        "bestScenario": "marathon",
+        "scores": {
+          "duel": 115.48840910563051,
+          "escort": 114.33146403271127,
+          "marathon": 133.47416003223526,
+          "squad": 93.91699798084396,
+          "swarm": 92.3398599397325
+        }
+      },
+      {
+        "species": "ember_wasp",
+        "best": 164.70056594439276,
+        "bestScenario": "marathon",
+        "scores": {
+          "duel": 129.8480836857479,
+          "escort": 158.38131194007235,
+          "marathon": 164.70056594439276,
+          "squad": 161.04721714853477,
+          "swarm": 116.91815864073203
+        }
+      },
+      {
+        "species": "lancer_beetle",
+        "best": 122.21161374607195,
+        "bestScenario": "marathon",
+        "scores": {
+          "duel": 111.5135553327051,
+          "escort": 110.81317426756532,
+          "marathon": 122.21161374607195,
+          "squad": 119.56312988519905,
+          "swarm": 99.90073794304301
+        }
+      },
+      {
+        "species": "medic_moth",
+        "best": 106.4102386109443,
+        "bestScenario": "marathon",
+        "scores": {
+          "duel": 100.76224842843085,
+          "escort": 88.98474274680176,
+          "marathon": 106.4102386109443,
+          "squad": 98.44225701676308,
+          "swarm": 47.232584711700696
+        }
+      },
+      {
+        "species": "minotaur",
+        "best": 128.9796826651878,
+        "bestScenario": "squad",
+        "scores": {
+          "duel": 80.5097865854956,
+          "escort": 83.38865059559352,
+          "marathon": 106.35703087258119,
+          "squad": 128.9796826651878,
+          "swarm": 89.37652728985341
+        }
+      },
+      {
+        "species": "porcupine",
+        "best": 223.11493249068022,
+        "bestScenario": "squad",
+        "scores": {
+          "duel": 149.57318780179043,
+          "escort": 157.22614615382182,
+          "marathon": 218.59635863418796,
+          "squad": 223.11493249068022,
+          "swarm": 127.67278653727608
+        }
+      },
+      {
+        "species": "pyre_slime",
+        "best": 262.98036100337976,
+        "bestScenario": "squad",
+        "scores": {
+          "duel": 98.66694530059374,
+          "escort": 155.17130991732756,
+          "marathon": 178.10820071707676,
+          "squad": 262.98036100337976,
+          "swarm": 106.94639506742045
+        }
+      },
+      {
+        "species": "rally_beetle",
+        "best": 162.48456078185615,
+        "bestScenario": "squad",
+        "scores": {
+          "duel": 122.91494125909826,
+          "escort": 106.11904745791253,
+          "marathon": 148.66451601821882,
+          "squad": 162.48456078185615,
+          "swarm": 56.86571347832603
+        }
+      },
+      {
+        "species": "skipjack",
+        "best": 87.03108520439984,
+        "bestScenario": "squad",
+        "scores": {
+          "duel": 74.49633299240496,
+          "escort": 65.82321417792221,
+          "marathon": 79.81177630342712,
+          "squad": 87.03108520439984,
+          "swarm": 52.48221168973675
+        }
+      },
+      {
+        "species": "stone_golem",
+        "best": 185.45015704499804,
+        "bestScenario": "squad",
+        "scores": {
+          "duel": 109.51331218772384,
+          "escort": 118.3729891684687,
+          "marathon": 140.4408609166877,
+          "squad": 185.45015704499804,
+          "swarm": 92.21929118511987
+        }
+      },
+      {
+        "species": "swordling",
+        "best": 212.9251531776403,
+        "bestScenario": "squad",
+        "scores": {
+          "duel": 124.95999881157734,
+          "escort": 137.0218750955167,
+          "marathon": 156.39623544029536,
+          "squad": 212.9251531776403,
+          "swarm": 110.34733747157397
+        }
+      },
+      {
+        "species": "totem_shaman",
+        "best": 98.00139409560671,
+        "bestScenario": "duel",
+        "scores": {
+          "duel": 98.00139409560671,
+          "escort": 78.36085965103018,
+          "marathon": 95.58316673856247,
+          "squad": 88.38797929938023,
+          "swarm": 41.253104933002426
+        }
+      }
+    ],
+    "fusion": {
+      "fusions": 45,
+      "offspring": 564,
+      "validRate": 1,
+      "loopRate": 0,
+      "meanFight": 170.60049910067124,
+      "meanFinal": 199.22065476805994,
+      "levelFightCorrelation": 0.25520586524107436,
+      "categories": [
+        {
+          "name": "Tank",
+          "value": 0.30851063829787234,
+          "count": 174
+        },
+        {
+          "name": "Carry",
+          "value": 0.25177304964539005,
+          "count": 142
+        },
+        {
+          "name": "Skirmisher",
+          "value": 0.21453900709219859,
+          "count": 121
+        },
+        {
+          "name": "Duelist",
+          "value": 0.18439716312056736,
+          "count": 104
+        },
+        {
+          "name": "CrowdController",
+          "value": 0.031914893617021274,
+          "count": 18
+        },
+        {
+          "name": "Support",
+          "value": 0.008865248226950355,
+          "count": 5
+        }
+      ],
+      "fightByMutation": [
+        {
+          "name": "None",
+          "value": 200.25783792890746,
+          "count": 150
+        },
+        {
+          "name": "Low",
+          "value": 168.45848452381978,
+          "count": 132
+        },
+        {
+          "name": "Medium",
+          "value": 148.47546171285833,
+          "count": 90
+        },
+        {
+          "name": "High",
+          "value": 151.49864221565392,
+          "count": 36
+        },
+        {
+          "name": "Extreme",
+          "value": 161.06886648960005,
+          "count": 156
+        }
+      ],
+      "fightByLevel": [
+        {
+          "name": "0\u002B",
+          "value": 143.0729560561224,
+          "count": 29
+        },
+        {
+          "name": "20\u002B",
+          "value": 152.9482446251338,
+          "count": 226
+        },
+        {
+          "name": "40\u002B",
+          "value": 169.3172321261752,
+          "count": 168
+        },
+        {
+          "name": "60\u002B",
+          "value": 207.3505092695046,
+          "count": 128
+        },
+        {
+          "name": "80\u002B",
+          "value": 189.3886722477625,
+          "count": 11
+        },
+        {
+          "name": "100\u002B",
+          "value": 216.9134517257657,
+          "count": 2
+        }
+      ]
+    }
+  },
+  {
+    "runId": "20261230-170334-default",
+    "profile": "Default",
+    "seed": 41066,
+    "runsPerFight": 3,
+    "fusions": 45,
+    "overrides": "",
+    "pacing": [
+      {
+        "scenario": "escort",
+        "avgDuration": 23.955735863579644,
+        "timeLimit": 25,
+        "decidedRate": 0.2222222222222222
+      },
+      {
+        "scenario": "squad",
+        "avgDuration": 22.48723971048991,
+        "timeLimit": 25,
+        "decidedRate": 0.4666666666666667
+      },
+      {
+        "scenario": "swarm",
+        "avgDuration": 18.291745736863877,
+        "timeLimit": 25,
+        "decidedRate": 0.6666666666666666
+      },
+      {
+        "scenario": "duel",
+        "avgDuration": 27.092724990844726,
+        "timeLimit": 30,
+        "decidedRate": 0.4222222222222222
+      },
+      {
+        "scenario": "marathon",
+        "avgDuration": 28.87047555711534,
+        "timeLimit": 40,
+        "decidedRate": 0.6
+      }
+    ],
+    "species": [
+      {
+        "species": "archer_imp",
+        "best": 115.66067749620709,
+        "bestScenario": "marathon",
+        "scores": {
+          "duel": 71.32065607483979,
+          "escort": 90.51667515910191,
+          "marathon": 115.66067749620709,
+          "squad": 54.91292978214173,
+          "swarm": 43.11646603512655
+        }
+      },
+      {
+        "species": "blink_fox",
+        "best": 292.13275206836005,
+        "bestScenario": "marathon",
+        "scores": {
+          "duel": 101.91082802547771,
+          "escort": 147.48406293255175,
+          "marathon": 292.13275206836005,
+          "squad": 140.90086786233587,
+          "swarm": 158.16964209011965
+        }
+      },
+      {
+        "species": "bomb_tick",
+        "best": 138.8939714044856,
+        "bestScenario": "swarm",
+        "scores": {
+          "duel": 72.60609770276744,
+          "escort": 125.00049332965922,
+          "marathon": 95.44166993676104,
+          "squad": 56.06336197756006,
+          "swarm": 138.8939714044856
+        }
+      },
+      {
+        "species": "ember_wasp",
+        "best": 154.46370998807996,
+        "bestScenario": "marathon",
+        "scores": {
+          "duel": 79.61220118650203,
+          "escort": 134.83463342255948,
+          "marathon": 154.46370998807996,
+          "squad": 70.9906595273296,
+          "swarm": 103.48290949789838
+        }
+      },
+      {
+        "species": "lancer_beetle",
+        "best": 125.07129375594553,
+        "bestScenario": "marathon",
+        "scores": {
+          "duel": 107.64331210191084,
+          "escort": 103.92284021094957,
+          "marathon": 125.07129375594553,
+          "squad": 71.25078382944395,
+          "swarm": 93.10272853942836
+        }
+      },
+      {
+        "species": "medic_moth",
+        "best": 110.4053317123293,
+        "bestScenario": "marathon",
+        "scores": {
+          "duel": 67.19745222929936,
+          "escort": 85.40541263147102,
+          "marathon": 110.4053317123293,
+          "squad": 57.70820561693224,
+          "swarm": 46.60546482420559
+        }
+      },
+      {
+        "species": "minotaur",
+        "best": 128.42705536779638,
+        "bestScenario": "marathon",
+        "scores": {
+          "duel": 46.809418224225375,
+          "escort": 92.76512327073301,
+          "marathon": 128.42705536779638,
+          "squad": 76.1324609192741,
+          "swarm": 117.86315376207574
+        }
+      },
+      {
+        "species": "porcupine",
+        "best": 226.24991339552054,
+        "bestScenario": "marathon",
+        "scores": {
+          "duel": 126.43312101910828,
+          "escort": 172.67681340265656,
+          "marathon": 226.24991339552054,
+          "squad": 101.32681050469733,
+          "swarm": 149.96645604082315
+        }
+      },
+      {
+        "species": "pyre_slime",
+        "best": 250.82105867815943,
+        "bestScenario": "marathon",
+        "scores": {
+          "duel": 105.47734369897539,
+          "escort": 177.37419306442501,
+          "marathon": 250.82105867815943,
+          "squad": 113.6633890809987,
+          "swarm": 144.5688789348393
+        }
+      },
+      {
+        "species": "rally_beetle",
+        "best": 135.1493985656974,
+        "bestScenario": "marathon",
+        "scores": {
+          "duel": 83.05732484076431,
+          "escort": 98.9257306838724,
+          "marathon": 135.1493985656974,
+          "squad": 58.25644128811114,
+          "swarm": 56.58337446342271
+        }
+      },
+      {
+        "species": "skipjack",
+        "best": 73.22183057011937,
+        "bestScenario": "escort",
+        "scores": {
+          "duel": 53.49746380641961,
+          "escort": 73.22183057011937,
+          "marathon": 68.95323541665273,
+          "squad": 48.11693397688005,
+          "swarm": 52.55666274857336
+        }
+      },
+      {
+        "species": "stone_golem",
+        "best": 206.93448240545177,
+        "bestScenario": "marathon",
+        "scores": {
+          "duel": 71.97452229299363,
+          "escort": 113.47752677675955,
+          "marathon": 206.93448240545177,
+          "squad": 86.19848228359194,
+          "swarm": 104.36719557454855
+        }
+      },
+      {
+        "species": "swordling",
+        "best": 220.16786274537515,
+        "bestScenario": "marathon",
+        "scores": {
+          "duel": 84.70525172106021,
+          "escort": 113.62442661374494,
+          "marathon": 220.16786274537515,
+          "squad": 85.49753287842857,
+          "swarm": 129.4231152137132
+        }
+      },
+      {
+        "species": "totem_shaman",
+        "best": 118.2214978682773,
+        "bestScenario": "marathon",
+        "scores": {
+          "duel": 81.52307192231439,
+          "escort": 87.46569856169474,
+          "marathon": 118.2214978682773,
+          "squad": 36.428310291091606,
+          "swarm": 47.535376560034074
+        }
+      }
+    ],
+    "fusion": {
+      "fusions": 45,
+      "offspring": 606,
+      "validRate": 1,
+      "loopRate": 0,
+      "meanFight": 184.71554955817666,
+      "meanFinal": 213.79690524122768,
+      "levelFightCorrelation": 0.4343145575024682,
+      "categories": [
+        {
+          "name": "Tank",
+          "value": 0.3234323432343234,
+          "count": 196
+        },
+        {
+          "name": "Duelist",
+          "value": 0.21617161716171618,
+          "count": 131
+        },
+        {
+          "name": "Skirmisher",
+          "value": 0.19636963696369636,
+          "count": 119
+        },
+        {
+          "name": "Carry",
+          "value": 0.18151815181518152,
+          "count": 110
+        },
+        {
+          "name": "CrowdController",
+          "value": 0.07095709570957096,
+          "count": 43
+        },
+        {
+          "name": "Support",
+          "value": 0.01155115511551155,
+          "count": 7
+        }
+      ],
+      "fightByMutation": [
+        {
+          "name": "None",
+          "value": 203.60679587808542,
+          "count": 186
+        },
+        {
+          "name": "Low",
+          "value": 211.42759814596948,
+          "count": 42
+        },
+        {
+          "name": "Medium",
+          "value": 178.9907583068809,
+          "count": 168
+        },
+        {
+          "name": "High",
+          "value": 169.60883237262394,
+          "count": 90
+        },
+        {
+          "name": "Extreme",
+          "value": 165.42964639756897,
+          "count": 120
+        }
+      ],
+      "fightByLevel": [
+        {
+          "name": "-20\u002B",
+          "value": 93.05299929050213,
+          "count": 1
+        },
+        {
+          "name": "0\u002B",
+          "value": 131.87948551382834,
+          "count": 75
+        },
+        {
+          "name": "20\u002B",
+          "value": 166.66905670738436,
+          "count": 216
+        },
+        {
+          "name": "40\u002B",
+          "value": 195.85522440713459,
+          "count": 220
+        },
+        {
+          "name": "60\u002B",
+          "value": 234.81212496770792,
+          "count": 80
+        },
+        {
+          "name": "80\u002B",
+          "value": 279.1566005843092,
+          "count": 13
+        },
+        {
+          "name": "100\u002B",
+          "value": 450.9371960501421,
+          "count": 1
+        }
+      ]
+    }
+  },
+  {
+    "runId": "20261230-170517-low-steer",
+    "profile": "Low steer",
+    "seed": 29552,
+    "runsPerFight": 3,
+    "fusions": 45,
+    "overrides": "sim.steerRate=1",
+    "pacing": [
+      {
+        "scenario": "escort",
+        "avgDuration": 22.637978066338434,
+        "timeLimit": 25,
+        "decidedRate": 0.4
+      },
+      {
+        "scenario": "squad",
+        "avgDuration": 25.016460418701172,
+        "timeLimit": 25,
+        "decidedRate": 0
+      },
+      {
+        "scenario": "swarm",
+        "avgDuration": 21.839842139350043,
+        "timeLimit": 25,
+        "decidedRate": 0.4888888888888889
+      },
+      {
+        "scenario": "duel",
+        "avgDuration": 28.39048300849067,
+        "timeLimit": 30,
+        "decidedRate": 0.24444444444444444
+      },
+      {
+        "scenario": "marathon",
+        "avgDuration": 34.82112558152941,
+        "timeLimit": 40,
+        "decidedRate": 0.4222222222222222
+      }
+    ],
+    "species": [
+      {
+        "species": "archer_imp",
+        "best": 109.64822897179444,
+        "bestScenario": "squad",
+        "scores": {
+          "duel": 82.09600099133692,
+          "escort": 96.87912842045115,
+          "marathon": 94.51343740337931,
+          "squad": 109.64822897179444,
+          "swarm": 58.89880169719261
+        }
+      },
+      {
+        "species": "blink_fox",
+        "best": 222.4872013961993,
+        "bestScenario": "escort",
+        "scores": {
+          "duel": 117.91971051482939,
+          "escort": 222.4872013961993,
+          "marathon": 194.80685920755596,
+          "squad": 198.3959118050317,
+          "swarm": 177.46691920222864
+        }
+      },
+      {
+        "species": "bomb_tick",
+        "best": 159.9512739543065,
+        "bestScenario": "swarm",
+        "scores": {
+          "duel": 73.87743814053306,
+          "escort": 122.90148655167984,
+          "marathon": 101.98366121677022,
+          "squad": 126.94451897442325,
+          "swarm": 159.9512739543065
+        }
+      },
+      {
+        "species": "ember_wasp",
+        "best": 184.60926706997859,
+        "bestScenario": "squad",
+        "scores": {
+          "duel": 126.5024742548328,
+          "escort": 124.98402217002243,
+          "marathon": 151.10637225174122,
+          "squad": 184.60926706997859,
+          "swarm": 157.14216342052774
+        }
+      },
+      {
+        "species": "lancer_beetle",
+        "best": 156.7257804094376,
+        "bestScenario": "squad",
+        "scores": {
+          "duel": 88.80396909541265,
+          "escort": 107.12215572161186,
+          "marathon": 111.9140764234371,
+          "squad": 156.7257804094376,
+          "swarm": 109.28154881435916
+        }
+      },
+      {
+        "species": "medic_moth",
+        "best": 148.4982681729943,
+        "bestScenario": "escort",
+        "scores": {
+          "duel": 62.504909845676984,
+          "escort": 148.4982681729943,
+          "marathon": 130.0859533277293,
+          "squad": 133.13878490766456,
+          "swarm": 60.619232792334216
+        }
+      },
+      {
+        "species": "minotaur",
+        "best": 132.9377872835699,
+        "bestScenario": "escort",
+        "scores": {
+          "duel": 52.24290972175985,
+          "escort": 132.9377872835699,
+          "marathon": 108.24316265702848,
+          "squad": 92.41339562484883,
+          "swarm": 106.55439046264237
+        }
+      },
+      {
+        "species": "porcupine",
+        "best": 188.24238337782515,
+        "bestScenario": "swarm",
+        "scores": {
+          "duel": 104.4858194435197,
+          "escort": 168.82853998639962,
+          "marathon": 175.84496535505144,
+          "squad": 167.83721471692883,
+          "swarm": 188.24238337782515
+        }
+      },
+      {
+        "species": "pyre_slime",
+        "best": 239.66936262638185,
+        "bestScenario": "escort",
+        "scores": {
+          "duel": 118.28337936854166,
+          "escort": 239.66936262638185,
+          "marathon": 186.19252766242803,
+          "squad": 224.2035229190986,
+          "swarm": 159.1036663950041
+        }
+      },
+      {
+        "species": "rally_beetle",
+        "best": 144.68511426816602,
+        "bestScenario": "escort",
+        "scores": {
+          "duel": 87.24565923533895,
+          "escort": 144.68511426816602,
+          "marathon": 129.5768031174186,
+          "squad": 128.02950814514543,
+          "swarm": 68.15427817623561
+        }
+      },
+      {
+        "species": "skipjack",
+        "best": 98.23065579279718,
+        "bestScenario": "squad",
+        "scores": {
+          "duel": 66.76902111576739,
+          "escort": 60.497536937234806,
+          "marathon": 90.50650569176337,
+          "squad": 98.23065579279718,
+          "swarm": 64.1449908055173
+        }
+      },
+      {
+        "species": "stone_golem",
+        "best": 135.16070532811335,
+        "bestScenario": "escort",
+        "scores": {
+          "duel": 74.25956453307295,
+          "escort": 135.16070532811335,
+          "marathon": 124.26120914887574,
+          "squad": 101.09420308624327,
+          "swarm": 99.02828938837406
+        }
+      },
+      {
+        "species": "swordling",
+        "best": 168.89882121777455,
+        "bestScenario": "marathon",
+        "scores": {
+          "duel": 108.5752202686193,
+          "escort": 98.8141541873162,
+          "marathon": 168.89882121777455,
+          "squad": 161.71824760064325,
+          "swarm": 137.70982828448354
+        }
+      },
+      {
+        "species": "totem_shaman",
+        "best": 112.34730784953541,
+        "bestScenario": "squad",
+        "scores": {
+          "duel": 67.536151830266,
+          "escort": 76.09926790085002,
+          "marathon": 109.29727999625823,
+          "squad": 112.34730784953541,
+          "swarm": 64.89912824570911
+        }
+      }
+    ],
+    "fusion": {
+      "fusions": 45,
+      "offspring": 648,
+      "validRate": 1,
+      "loopRate": 0,
+      "meanFight": 176.9361013557819,
+      "meanFinal": 204.32969033197173,
+      "levelFightCorrelation": 0.32020941183437274,
+      "categories": [
+        {
+          "name": "Tank",
+          "value": 0.3950617283950617,
+          "count": 256
+        },
+        {
+          "name": "Skirmisher",
+          "value": 0.21450617283950618,
+          "count": 139
+        },
+        {
+          "name": "Duelist",
+          "value": 0.21450617283950618,
+          "count": 139
+        },
+        {
+          "name": "Carry",
+          "value": 0.12962962962962962,
+          "count": 84
+        },
+        {
+          "name": "CrowdController",
+          "value": 0.029320987654320986,
+          "count": 19
+        },
+        {
+          "name": "Support",
+          "value": 0.016975308641975308,
+          "count": 11
+        }
+      ],
+      "fightByMutation": [
+        {
+          "name": "None",
+          "value": 176.82025741392903,
+          "count": 168
+        },
+        {
+          "name": "Low",
+          "value": 201.1603272655576,
+          "count": 240
+        },
+        {
+          "name": "Medium",
+          "value": 164.6730154383754,
+          "count": 102
+        },
+        {
+          "name": "High",
+          "value": 139.7282510948938,
+          "count": 102
+        },
+        {
+          "name": "Extreme",
+          "value": 156.14951952442496,
+          "count": 36
+        }
+      ],
+      "fightByLevel": [
+        {
+          "name": "-20\u002B",
+          "value": 76.11940298507463,
+          "count": 1
+        },
+        {
+          "name": "0\u002B",
+          "value": 124.71198181633787,
+          "count": 57
+        },
+        {
+          "name": "20\u002B",
+          "value": 158.04059386830076,
+          "count": 178
+        },
+        {
+          "name": "40\u002B",
+          "value": 188.29076605498776,
+          "count": 239
+        },
+        {
+          "name": "60\u002B",
+          "value": 196.73918615181387,
+          "count": 166
+        },
+        {
+          "name": "80\u002B",
+          "value": 239.78108787566072,
+          "count": 7
+        }
+      ]
+    }
+  }
+]

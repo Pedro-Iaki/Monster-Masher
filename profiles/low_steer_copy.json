@@ -1,0 +1,12 @@
+{
+  "name": "Low steer copy",
+  "description": "steer",
+  "overrides": {
+    "modifiers.aimSpreadDeg": 15,
+    "modifiers.aimTurnRateMult": 3,
+    "modifiers.contactKnockback": 1,
+    "modifiers.projectileKnockback": 1,
+    "sim.steerRate": 1
+  },
+  "isDefault": false
+}
